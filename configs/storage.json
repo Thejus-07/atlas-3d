@@ -1,0 +1,9 @@
+{
+  "provider": "google_drive",
+  "normal_budget_bytes": 1000000000,
+  "absolute_limit_bytes": 2000000000,
+  "approval_required_above_normal_budget": true,
+  "allow_automatic_cleanup": false,
+  "store_large_public_datasets": false,
+  "store_pretrained_weights_by_default": false
+}

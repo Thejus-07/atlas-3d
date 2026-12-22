@@ -1,0 +1,21 @@
+{
+  "purpose": "Observed Day 1 environment",
+  "validated_portable_lockfile": false,
+  "python": "3.13.18",
+  "platform": "Google Colab CPU",
+  "packages": {
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "opencv-contrib-python": "4.14.0.94",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "pillow": "13.0.0",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "scikit-learn": "1.6.1",
+    "plotly": "5.24.1",
+    "pytest": "9.2.0",
+    "setuptools": "84.2.1"
+  }
+}

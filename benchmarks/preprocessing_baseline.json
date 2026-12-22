@@ -1,0 +1,76 @@
+{
+  "timestamp_utc": "2026-12-22T12:53:10.098977+00:00",
+  "environment": {
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "python": "3.13.18",
+    "opencv": "5.1.0",
+    "numpy": "2.4.6",
+    "logical_cpu_cores": 2,
+    "opencv_threads": 2,
+    "runtime": "Google Colab CPU"
+  },
+  "parameters": {
+    "kernel_size": 5,
+    "low_threshold": 50,
+    "high_threshold": 150,
+    "warmup_runs": 5,
+    "benchmark_runs": 30,
+    "input_type": "seeded random RGB image",
+    "random_seed": 42
+  },
+  "results": [
+    {
+      "resolution": "VGA",
+      "width": 640,
+      "height": 480,
+      "pixels": 307200,
+      "runs": 30,
+      "mean_ms": 8.251,
+      "median_ms": 7.642,
+      "min_ms": 6.468,
+      "max_ms": 13.175,
+      "p95_ms": 11.513,
+      "estimated_fps": 121.2
+    },
+    {
+      "resolution": "HD",
+      "width": 1280,
+      "height": 720,
+      "pixels": 921600,
+      "runs": 30,
+      "mean_ms": 13.491,
+      "median_ms": 11.607,
+      "min_ms": 11.384,
+      "max_ms": 32.447,
+      "p95_ms": 25.253,
+      "estimated_fps": 74.12
+    },
+    {
+      "resolution": "Full HD",
+      "width": 1920,
+      "height": 1080,
+      "pixels": 2073600,
+      "runs": 30,
+      "mean_ms": 26.798,
+      "median_ms": 26.534,
+      "min_ms": 26.141,
+      "max_ms": 29.017,
+      "p95_ms": 28.506,
+      "estimated_fps": 37.32
+    },
+    {
+      "resolution": "4K UHD",
+      "width": 3840,
+      "height": 2160,
+      "pixels": 8294400,
+      "runs": 30,
+      "mean_ms": 102.427,
+      "median_ms": 101.819,
+      "min_ms": 93.892,
+      "max_ms": 116.967,
+      "p95_ms": 114.153,
+      "estimated_fps": 9.76
+    }
+  ]
+}
