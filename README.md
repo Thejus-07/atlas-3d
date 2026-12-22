@@ -20,11 +20,18 @@ and reasoning about their three-dimensional structure.
 - ATLAS 3D Lite (CPU compatible)
 - ATLAS 3D Interactive Demo
 
-### Current status
-Day 1: Initial preprocessing engine implemented.
-All 18 automated tests passed.
-Preprocessing benchmark completed on Colab CPU.
-Full reconstruction remains unimplemented.
+### Current status — Day 2
+
+- RGB image loading, metadata extraction, and image preprocessing implemented.
+- Pinhole camera intrinsics, perspective projection, and back-projection implemented.
+- First synthetic RGB-D point cloud generated with 19,200 points using known depths.
+- All 60 automated tests passed (18 from Day 1 and 42 added on Day 2).
+- Preprocessing and geometry benchmarks completed on Colab CPU.
+- Day 2 source code pushed to GitHub and independently backed up to Google Drive.
+
+**Next milestone:** ORB feature detection and matching.
+
+**Not yet implemented:** Real-world depth estimation, camera calibration, tracking, SLAM, full scene reconstruction, and semantic mapping.
 
 ### Development
 Source code: GitHub
