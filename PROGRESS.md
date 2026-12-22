@@ -75,3 +75,50 @@ Clone the latest GitHub repository into /content/atlas-3d.
 Read PROGRESS.md and CHANGELOG.md.
 Restore dependencies and rerun automated tests.
 Continue with the next unfinished task.
+
+## Day 2 Development Milestone
+
+### Day 1 checkpoint reconciliation
+
+- GitHub commit verified:
+  107b1889bf878fc2af50b0641a33fcf570f402f8
+- Day 1 source archive saved to Google Drive:
+  Atlas-3D/backups/atlas3d_day01_107b1889.zip
+- Day 1 regression tests passed: 18/18.
+
+### Day 2 completed development
+
+- [x] Restore cloud environment.
+- [x] Verify dependencies.
+- [x] Implement RGB image input.
+- [x] Validate image coordinates.
+- [x] Implement camera intrinsics.
+- [x] Implement perspective projection.
+- [x] Project synthetic 3D cube.
+- [x] Implement back-projection.
+- [x] Validate numerical round-trip accuracy.
+- [x] Generate 19,200-point synthetic point cloud.
+- [x] Pass all 60 automated tests.
+- [x] Benchmark six geometry workloads.
+- [x] Record experiment results.
+- [x] Update documentation.
+
+### Day 2 checkpoint
+
+GitHub synchronization and independent Drive backup
+must be verified before closing the cloud runtime.
+
+### Day 3 planned development
+
+1. Restore the latest GitHub checkpoint.
+2. Verify all 60 existing automated tests.
+3. Understand image features and keypoints.
+4. Implement ORB feature detection.
+5. Understand binary feature descriptors.
+6. Implement feature matching.
+7. Evaluate matching quality.
+8. Add automated tests and benchmarks.
+9. Save documentation and independent backup.
+
+Continue using browser-only cloud development.
+Do not install project dependencies locally.

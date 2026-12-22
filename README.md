@@ -43,3 +43,36 @@ for the initial cloud workflow.
 ### License
 MIT for original project source code.
 Third-party models and datasets may have other licenses.
+
+## Day 2 Development Milestone
+
+ATLAS 3D now includes:
+
+- RGB image loading and metadata extraction.
+- Validated pinhole camera intrinsics.
+- Intrinsic and inverse intrinsic matrices.
+- Vectorized 3D-to-2D perspective projection.
+- 2D-to-3D back-projection using known Z-depth.
+- Image boundary validation.
+- Synthetic 3D cube projection.
+- Synthetic RGB-D point cloud with 19,200 points.
+
+### Validation
+
+- 60 automated tests passed.
+- Six geometry benchmark workloads verified.
+- Largest benchmark: 921,600 points.
+- Maximum benchmark round-trip error: 6.217e-15.
+
+### Current limitations
+
+The system uses synthetic camera parameters and known
+depth values. Real-world reconstruction, camera tracking,
+AI depth estimation and semantic mapping are not yet
+implemented.
+
+Benchmark timings measure individual geometry operations,
+not end-to-end engine performance.
+
+Detailed results:
+`docs/experiments/day02.json`

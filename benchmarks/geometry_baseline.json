@@ -1,0 +1,101 @@
+{
+  "timestamp": "2026-12-22T14:07:43.418998+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "seed": 42,
+  "warmup_runs": 3,
+  "measured_runs": 10,
+  "results": [
+    {
+      "point_count": 1000,
+      "projection": {
+        "mean_ms": 0.10476890015524987,
+        "median_ms": 0.08257650006271433,
+        "p95_ms": 0.20088380026663777
+      },
+      "backprojection": {
+        "mean_ms": 0.17177090007862716,
+        "median_ms": 0.16633299992463435,
+        "p95_ms": 0.19734655008960542
+      },
+      "max_roundtrip_error": 3.66205343881779e-15,
+      "xyz_memory_bytes": 24000
+    },
+    {
+      "point_count": 10000,
+      "projection": {
+        "mean_ms": 0.5281997000111005,
+        "median_ms": 0.5201999999826512,
+        "p95_ms": 0.5747084001768599
+      },
+      "backprojection": {
+        "mean_ms": 2.770914599977914,
+        "median_ms": 2.5798394997309515,
+        "p95_ms": 5.2573501500774
+      },
+      "max_roundtrip_error": 5.329070518200751e-15,
+      "xyz_memory_bytes": 240000
+    },
+    {
+      "point_count": 19200,
+      "projection": {
+        "mean_ms": 1.787288500008799,
+        "median_ms": 1.3775099998838414,
+        "p95_ms": 3.093419450010515
+      },
+      "backprojection": {
+        "mean_ms": 2.0565803000408778,
+        "median_ms": 1.9197320000330365,
+        "p95_ms": 2.9290125999750654
+      },
+      "max_roundtrip_error": 4.446439748506845e-15,
+      "xyz_memory_bytes": 460800
+    },
+    {
+      "point_count": 76800,
+      "projection": {
+        "mean_ms": 8.793120900054419,
+        "median_ms": 7.783398000128727,
+        "p95_ms": 11.831008599961024
+      },
+      "backprojection": {
+        "mean_ms": 14.254320699956224,
+        "median_ms": 12.702350000154183,
+        "p95_ms": 23.569235749755528
+      },
+      "max_roundtrip_error": 5.333694441429199e-15,
+      "xyz_memory_bytes": 1843200
+    },
+    {
+      "point_count": 307200,
+      "projection": {
+        "mean_ms": 22.35699210000348,
+        "median_ms": 22.366501000078642,
+        "p95_ms": 29.39577394995467
+      },
+      "backprojection": {
+        "mean_ms": 44.66745160002574,
+        "median_ms": 45.321024000031684,
+        "p95_ms": 66.64976165000098
+      },
+      "max_roundtrip_error": 6.217248937900877e-15,
+      "xyz_memory_bytes": 7372800
+    },
+    {
+      "point_count": 921600,
+      "projection": {
+        "mean_ms": 69.27354089998516,
+        "median_ms": 62.21939450006175,
+        "p95_ms": 102.21407395004003
+      },
+      "backprojection": {
+        "mean_ms": 102.26601839995055,
+        "median_ms": 82.21546300001137,
+        "p95_ms": 179.45529985004214
+      },
+      "max_roundtrip_error": 5.4930801582266845e-15,
+      "xyz_memory_bytes": 22118400
+    }
+  ]
+}
